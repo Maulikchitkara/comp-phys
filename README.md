@@ -1,4 +1,4 @@
-# iisc-winter-school-comp-phys
+comp-phys
 
 1. DAY - 1: <br>Solving For Sulfur Precursor Evaporation Flow rate (in sccm) and final time (in s) [resources: https://pubs.acs.org/doi/abs/10.1021/acsnano.5b07916]
 2. DAY - 2: <br>I. Gravitational Lensing (using lenstronomy python lib, DS9) <br>
